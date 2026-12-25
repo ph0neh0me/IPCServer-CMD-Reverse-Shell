@@ -9,6 +9,14 @@ Windows CMD stdout -> SMB inbound pipe  -> Linux terminal
 Windows CMD stdin  <- SMB outbound pipe <- Linux terminal
 ```
 
+## Usage
+
+```bash
+python3 ipcserver.py --listen eth1 --keepalive 30
+```
+
+Copy-paste the generated one-liner on the target. The keep-alive counter is in the title of the server window.
+
 ## Demonstration
 
 ![IPCServer demonstration](./evidence.png)
@@ -363,3 +371,7 @@ Windows machine can route to the Linux server address used in the UNC path.
 
 IPCServer is released under the MIT License. Impacket is a separate dependency
 distributed under its own license.
+
+## Disclaimer
+
+This project is provided exclusively for educational purposes, security research, and authorized penetration testing. Any use of this software against systems without explicit authorization is strictly prohibited. The software is provided "AS IS", without warranty of any kind, express or implied. To the fullest extent permitted by applicable law, the author and contributors shall not be held liable for any damages, losses, legal consequences, or misuse arising from the use of this software. Users assume full responsibility for their actions and for ensuring compliance with all applicable laws and regulations.
